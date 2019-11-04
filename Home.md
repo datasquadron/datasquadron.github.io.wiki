@@ -1,5 +1,7 @@
 Please, see **[reference post](https://github.com/datasquadron/datasquadron.github.io/wiki/Reference-Post)** for post metadata example
 
+For Hero anatomy and pinned posts info, please see [Pinned Posts](https://github.com/datasquadron/datasquadron.github.io/wiki/Pinned-Posts).
+
 ***
 
 `layout: post`

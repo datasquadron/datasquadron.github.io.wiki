@@ -1,3 +1,5 @@
+Please, see [reference post](https://github.com/datasquadron/datasquadron.github.io/wiki/Reference-Post) for post metadata example
+
 `layout: post`
 
 **Required.** What blog post should look like. With time, we could have more then one type (say, post, white paper, videopost, etc). 

@@ -15,3 +15,5 @@ pin_to_hero: true
 
 Post content goes here
 ```
+
+Some of the items from the metadata of a pinned post will be reflected on the front page in the hero area. See [Pinned Posts](https://github.com/datasquadron/datasquadron.github.io/wiki/Pinned-Posts) for details.

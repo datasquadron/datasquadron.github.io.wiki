@@ -1,3 +1,4 @@
+```markdown
 ---
 layout: post
 title: "Introduction to Tableau Prep Pointers"
@@ -26,4 +27,4 @@ As Tableau already includes powerful features for combining data from different 
 - And like the desktop version, it’s all done in a very visual, intuitive way that requires minimal coding.
   
 We’ll dive into these features and more in future episodes, so please click the Subscribe button to get notified when we publish a new one. Thanks for watching!
-
+```
